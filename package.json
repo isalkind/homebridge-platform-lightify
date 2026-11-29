@@ -1,14 +1,9 @@
 {
-  "name": "@isalkind/homebridge-platform-lightify",
-  "version": "0.5.0",
-  "description": "Homebridge plugin for OSRAM Lightify gateways using the local protocol (modernized fork of rainlake/homebridge-platform-lightify)",
+  "name": "homebridge-platform-lightify-revived",
+  "version": "0.5.1",
+  "description": "Revived, modernized Homebridge plugin fork of homebridge-platform-lightify for OSRAM Lightify gateways: local protocol, automatic gateway discovery, works with Homebridge 1.x and 2.x",
   "license": "ISC",
-  "keywords": [
-    "homebridge-plugin",
-    "lightify",
-    "osram",
-    "ledvance"
-  ],
+  "keywords": ["homebridge-plugin", "homebridge", "homekit", "lightify", "osram", "ledvance", "gateway"],
   "main": "index.js",
   "repository": {
     "type": "git",

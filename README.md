@@ -3,9 +3,7 @@
 Homebridge plugin for OSRAM Lightify gateways, using the gateway's local protocol (TCP 4000).
 The Lightify *cloud* was shut down in 2021; the local protocol does not need it.
 
-Based on rainlake/homebridge-platform-lightify 0.3.7.
-
-Original project appears abandoned. Resurrected for my own purposes with lots of help from AI. Use at your own risk.
+Based on rainlake/homebridge-platform-lightify 0.3.7. The original project is no longer maintained. Resurrected for my own purposes with lots of help from AI. Use at your own risk.
 
 See CHANGELOG for changes.
 
