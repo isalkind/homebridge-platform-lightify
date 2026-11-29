@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.5.1 (2026-11-29)
+
+### Notable Changes
+
+- Renamed from @isalkind/homebridge-platform-lightify to homebridge-platform-lightify-revived for better/easier discovery.
+
 ## 0.5.0 (2026-11-25)
 
 ### Notable Changes
